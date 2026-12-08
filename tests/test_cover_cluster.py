@@ -767,3 +767,4 @@ def test_cover_manual_mode_goto_position_ignored(cover_device: Device):
     d.zcl_cover_goto_position(endpoint, 80)
     assert d.zcl_cover_get_moving(endpoint) == ZCL_WINDOW_COVERING_MOVING_STOPPED
     assert d.zcl_cover_get_position(endpoint) == 50
+

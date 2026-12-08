@@ -8,7 +8,7 @@ Please describe what you are working on, under ## Upcoming
 
 ------------------------------------------------------->
 
-## Upcoming
+## 1.1.3
 
 ### Features
 
@@ -27,6 +27,7 @@ Please describe what you are working on, under ## Upcoming
   - New device: Moes 4-gang scene switch (`REMOTE_MOES_SWITCH_TS0044`)
 - **Battery measurement & reporting** (Zigbee `genPowerCfg` cluster) for Telink devices
 - **Deep retention sleep** for Telink end devices
+- **Configurable pulse duration** for latching relays
 
 ### Changes
 
@@ -51,6 +52,9 @@ Please describe what you are working on, under ## Upcoming
   - AC noise affecting Telink GPIO
   - Changing device type breaks Silabs NVM data
   - Reset needed 11 presses instead of 10
+  - ZHA quirk silently failed to apply on relay-less devices with LED indicators (scene remotes), leaving firmware attributes unreachable from the UI
+  - Silabs device dead after flashing when its SPI flash chip's JEDEC id was not in the bootloader's table (e.g. a ZBMINIL2 hardware variant with a different flash). The spiflash bootloader now falls back to a generic profile for any standard JEDEC SPI-NOR flash instead of failing storage init, so unknown-but-standard chips no longer need a per-chip bootloader build ([#422](https://github.com/romasku/tuya-zigbee-switch/issues/422))
+  - Silabs: bindings to Zigbee groups ignored when emitting commands
 - **New**
   - SONOFF ZBMINIL2 version updates broken?
 
