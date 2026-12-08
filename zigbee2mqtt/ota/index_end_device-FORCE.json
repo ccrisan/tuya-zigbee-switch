@@ -1,12 +1,12 @@
 [
   {
-    "fileName": "tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileName": "tlc_switch-1.1.3-68428b09-forced.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 151570,
-    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/ea4ea84cb3e94f43f3acae34aa954f3bc6f83958/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileSize": 151826,
+    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/refs/heads/customized/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.1.3-68428b09-forced.zigbee",
     "imageType": 43526,
     "manufacturerCode": 4417,
-    "sha512": "8c988fd886b2488e099192a9b62da1934e48bfe2a6688400d34d98962bccb7cb656a54f140a55dc815f9a7a51b05a8343a50f45aa8e6c8f7885bc63ed566db5a",
+    "sha512": "f63ecb56753bf1ae309b5dd14e87c6dbe0aa126631f7582cf96107d34b3dbe8aeea75e08b04a1f9c1c9172662efc6b979436460abb16967ac818cd32c63d9ea4",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmy4lslw",
@@ -15,13 +15,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileName": "tlc_switch-1.1.3-68428b09-forced.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 151570,
-    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/ea4ea84cb3e94f43f3acae34aa954f3bc6f83958/bin/end_device/MODULE_GIRIER_TS130F_1GANG_END_DEVICE/tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileSize": 151810,
+    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/refs/heads/customized/bin/end_device/MODULE_GIRIER_TS130F_1GANG_END_DEVICE/tlc_switch-1.1.3-68428b09-forced.zigbee",
     "imageType": 43616,
     "manufacturerCode": 4417,
-    "sha512": "1da61274fa35ec349f4ed3b244b50d5710c884f49e576cffbe128e5f9f52d50374e3ecdeb0d74535350afe61ebe9e78cfd98a45c0b5d43de17ff9304a4f97b4d",
+    "sha512": "c85fa53e9eb29a8b437be81142d8c34f117ae41827f4df75162783642057a19b6f7b25b2aca2075ac9bb8dc17f7ec5ca242266ccd0e24661ae1868c37d70e36f",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3210_dwytrmda",
@@ -29,13 +29,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileName": "tlc_switch-1.1.3-68428b09-forced.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 151570,
-    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/ea4ea84cb3e94f43f3acae34aa954f3bc6f83958/bin/end_device/MODULE_GIRIER_TS130F_2GANG_END_DEVICE/tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileSize": 151826,
+    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/refs/heads/customized/bin/end_device/MODULE_GIRIER_TS130F_2GANG_END_DEVICE/tlc_switch-1.1.3-68428b09-forced.zigbee",
     "imageType": 45597,
     "manufacturerCode": 4417,
-    "sha512": "97087e617f629d07b9b379a73dbf647319b7de06ef5e227f4559eb4f0abb04049184af49987c9f47363004402a0eb0f60a5389476e327c9eca85509c221b3ec2",
+    "sha512": "520b7ab64ec0d2f9bf2e77ca8988fde94c17885887366e31d64188c62243997a46ba445616ce654f25c7e6f1a45086ed9187a6b0178b9721bdc895414553de22",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_j1xl73iw",
@@ -43,13 +43,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileName": "tlc_switch-1.1.3-68428b09-forced.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 151570,
-    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/ea4ea84cb3e94f43f3acae34aa954f3bc6f83958/bin/end_device/MODULE_TUYA_OXT_TS0001_END_DEVICE/tlc_switch-1.1.2-b95e7920-forced.zigbee",
+    "fileSize": 151810,
+    "url": "https://github.com/ccrisan/tuya-zigbee-switch/raw/refs/heads/customized/bin/end_device/MODULE_TUYA_OXT_TS0001_END_DEVICE/tlc_switch-1.1.3-68428b09-forced.zigbee",
     "imageType": 43525,
     "manufacturerCode": 4417,
-    "sha512": "30ede53241ffcaa1effee7cf4b7052ae82f20aa224c5bb0f0aa9be75997bed0e5a811e82de90f36737ab841d8d5d140f3358648c43e2abf054c8cc0bd6d1d085",
+    "sha512": "5bbb0d79660cbaa807f1a4471d6daa8b412a7d3474c87ca2e44811471bd94b6b756f8dc6fc0539cd047b56b2db0ae03ba23073c12ab740d3cbd14b9113ae25b9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tqlv4ug4",
